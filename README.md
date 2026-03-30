@@ -14,6 +14,10 @@ An MCP server that enables AI agents to interact with [PumpSwap](https://swap.pu
 - **Token Price Query**: Retrieve current token prices in SOL.
 - **Pool Data Retrieval**: Fetch and display detailed pool information for a given token mint.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-pumpswap-mcp).
+
 ## Prerequisites
 
 - Python 3.13 or higher
